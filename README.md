@@ -1,5 +1,5 @@
 # Ryan Sansbury
 
-Business intelligence and applied AI for sales, finance, and operations teams.
+Analytics, engineering, and applied AI projects. 
 
-Projects at www.ryansansbury.com
+www.ryansansbury.com
