@@ -1,5 +1,5 @@
 # Ryan Sansbury
 
-Analytics and engineering projects across dashboards, integrations, and AI agents.
+Business intelligence and applied AI for sales, finance, and operations teams.
 
-Projects and contact at www.ryansansbury.com
+Projects at www.ryansansbury.com
